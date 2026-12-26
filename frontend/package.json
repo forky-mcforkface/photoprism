@@ -58,7 +58,7 @@
     "@vue/language-server": "^3.3.11",
     "@vue/test-utils": "^2.5.1",
     "@vvo/tzdb": "^6.198.0",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "axios-mock-adapter": "^2.1.0",
     "babel-loader": "^10.1.1",
     "babel-plugin-polyfill-corejs3": "^0.14.2",
